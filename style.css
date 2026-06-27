@@ -1,0 +1,193 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --bg:#0d1117;
+    --surface:#161b22;
+    --surface-hover:#1f2937;
+    --border:#30363d;
+    --text:#f0f6fc;
+    --muted:#8b949e;
+    --accent:#58a6ff;
+    --green:#3fb950;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:Inter,Segoe UI,Arial,sans-serif;
+    min-height:100vh;
+}
+
+.hero{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 20px 50px;
+}
+
+.tag{
+    color:var(--accent);
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-size:.9rem;
+    margin-bottom:10px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    color:var(--muted);
+    font-size:1.1rem;
+    max-width:650px;
+    line-height:1.7;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 24px;
+    border-radius:10px;
+    background:var(--accent);
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:.25s;
+}
+
+.btn:hover{
+    opacity:.9;
+    transform:translateY(-2px);
+}
+
+main{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+.toolbar{
+    display:flex;
+    gap:15px;
+    margin-bottom:35px;
+}
+
+.toolbar input,
+.toolbar select{
+    background:var(--surface);
+    color:white;
+    border:1px solid var(--border);
+    padding:14px 18px;
+    border-radius:10px;
+    outline:none;
+}
+
+.toolbar input{
+    flex:1;
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:18px;
+    padding:25px;
+    transition:.25s;
+}
+
+.project-card:hover{
+    transform:translateY(-6px);
+    border-color:var(--accent);
+}
+
+.card-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.repo-icon{
+    width:52px;
+    height:52px;
+    border-radius:14px;
+    background:#1d4ed8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.repo-icon svg{
+    width:24px;
+    height:24px;
+    stroke:white;
+    fill:none;
+    stroke-width:2;
+}
+
+.language{
+    padding:6px 12px;
+    border-radius:999px;
+    background:#1d4ed833;
+    color:#7dd3fc;
+    font-size:.85rem;
+}
+
+.project-card h2{
+    font-size:1.5rem;
+    margin-bottom:12px;
+}
+
+.description{
+    color:var(--muted);
+    line-height:1.6;
+    min-height:70px;
+}
+
+.stats{
+    display:flex;
+    justify-content:space-between;
+    color:var(--muted);
+    font-size:.9rem;
+    margin:25px 0;
+    border-top:1px solid var(--border);
+    border-bottom:1px solid var(--border);
+    padding:15px 0;
+}
+
+.repo-link{
+    color:var(--accent);
+    text-decoration:none;
+    font-weight:600;
+}
+
+.repo-link:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+.toolbar{
+    flex-direction:column;
+}
+
+.stats{
+    flex-direction:column;
+    gap:8px;
+}
+
+}
